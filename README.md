@@ -14,7 +14,7 @@ Use it for static and server-rendered pages: blogs, documentation, catalogs, new
 
 | Endpoint | Request | Credits |
 |---|---|---|
-| [Web Crawler API](#web-crawler-api) | `GET /v1/website/crawler` | 1 |
+| [Web Crawler API](#web-crawler-api) | `GET /v1/website/crawler` | 100 |
 
 ## Table of contents
 
@@ -44,7 +44,7 @@ pip install requests        # Python
 
 Fast HTTP pull of public HTML with no browser session. Ideal when the first response already contains the content you need.
 
-`GET https://api.browsersolver.com/v1/website/crawler` · **1 credit per request** · [API reference](https://app.browsersolver.com/openapi)
+`GET https://api.browsersolver.com/v1/website/crawler` · **100 credits per request** · [API reference](https://app.browsersolver.com/openapi)
 
 ### Request parameters
 
@@ -141,7 +141,7 @@ Create an account on [BrowserSolver](https://app.browsersolver.com/register), co
 
 ### How much does a request cost?
 
-Credits per call: `/v1/website/crawler` **1**. See [BrowserSolver pricing](https://www.browsersolver.com/pricing).
+Credits per call: `/v1/website/crawler` **100**. See [BrowserSolver pricing](https://www.browsersolver.com/pricing).
 
 ### Does the Crawler run JavaScript?
 
